@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 168" role="img" aria-labelledby="title desc">
+  <title id="title">Halden Peaks Residences</title>
+  <desc id="desc">Luxury alpine residence mark: twin peaks, a slender tower, and the Halden Peaks wordmark.</desc>
+  <defs>
+    <linearGradient id="plate" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a2d52"/>
+      <stop offset="1" stop-color="#12203c"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3e4c0"/>
+      <stop offset="1" stop-color="#d4b57a"/>
+    </linearGradient>
+    <linearGradient id="lav" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d4c8ee"/>
+      <stop offset="1" stop-color="#b9acd8"/>
+    </linearGradient>
+  </defs>
+  <!-- Self-contained plaque so the mark stays readable on GitHub light and dark themes. -->
+  <rect x="1.5" y="1.5" width="757" height="165" rx="28" fill="url(#plate)" stroke="#b9acd8" stroke-opacity=".38" stroke-width="3"/>
+  <g transform="translate(28 24)">
+    <rect width="120" height="120" rx="26" fill="#0f1b33" stroke="#ead5aa" stroke-opacity=".55" stroke-width="1.6"/>
+    <path d="M18 92 L46 34 L62 64 L78 28 L104 92" fill="none" stroke="url(#gold)" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M38 92 H84" stroke="#b9acd8" stroke-width="2" stroke-linecap="round"/>
+    <path d="M54 92 V58 H68 V92" fill="none" stroke="url(#lav)" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M57 66 H65 M57 74 H65 M57 82 H65" stroke="#e8e7ee" stroke-width="1.4" stroke-linecap="round"/>
+    <circle cx="61" cy="50" r="2.2" fill="#ead5aa"/>
+  </g>
+  <g fill="#f4efe4" font-family="Palatino, 'Palatino Linotype', Georgia, 'Times New Roman', serif">
+    <text x="176" y="78" font-size="42" letter-spacing="6.5">HALDEN PEAKS</text>
+  </g>
+  <g fill="#b9acd8" font-family="Avenir Next, Montserrat, 'Segoe UI', sans-serif">
+    <text x="178" y="112" font-size="15" letter-spacing="7.2">RESIDENCES</text>
+  </g>
+  <path d="M178 128 H430" stroke="#ead5aa" stroke-opacity=".7" stroke-width="1.2"/>
+  <text x="178" y="148" fill="#d7d3e4" font-family="Avenir Next, Montserrat, 'Segoe UI', sans-serif" font-size="11" letter-spacing="3.4">UPPER VALLEY  ·  ALPINE LIVING</text>
+</svg>
